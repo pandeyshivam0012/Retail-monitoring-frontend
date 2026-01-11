@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200..800&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --radius: 0.625rem;
+
+  /* PRIMARY */
+  --primary-light: #ecf2ff;
+  --primary-light-hover: #dde8ff;
+  --primary-light-active: #bdd2ff;
+  --primary: #4379ee;
+  --primary-hover: #104fd6;
+  --primary-active: #10378c;
+
+  /* SECONDARY */
+  --secondary-light: #fff0e6;
+  --secondary-light-hover: #ffe8d9;
+  --secondary-light-active: #ffd0b0;
+  --secondary: #ff6600;
+  --secondary-hover: #e65c00;
+  --secondary-active: #cc5200;
+
+  /* BODY */
+  --body-light: #e6e7ea;
+  --body-light-hover: #d9dae0;
+  --body-light-active: #b0b3bf;
+  --body: #000b2f;
+  --body-hover: #000a2a;
+  --body-active: #000926;
+  --muted-strong: #64748b;
+
+  /* Other Colors */
+  --warning: #ff0004;
+  --success: #00a6a8;
+  --black: #00080d;
+  --white: #f1f8f8;
+
+  /* Assigning main theme variables */
+  --background: var(--white);
+  --foreground: var(--body);
+  --card: var(--white);
+  --card-foreground: var(--body);
+  --popover: var(--white);
+  --popover-foreground: var(--body);
+  --primary-foreground: var(--white);
+  --secondary-foreground: var(--body);
+  --muted: #f6f6f6;
+  --muted-foreground: #8a8a8a;
+  --accent: #f6f6f6;
+  --accent-foreground: #8a8a8a;
+  --destructive: var(--warning);
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #c7d2fe;
+  font-family: 'Poppins', sans-serif;
+  --chart-1: #a3bffa;
+  --chart-2: #60a5fa;
+  --chart-3: #818cf8;
+  --chart-4: #fbbf24;
+  --chart-5: #f87171;
+  --sidebar: var(--white);
+  --sidebar-foreground: var(--body);
+  --sidebar-primary: var(--secondary);
+  --sidebar-primary-foreground: var(--white);
+  --sidebar-accent: var(--primary-light);
+  --sidebar-accent-foreground: var(--primary);
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #c7d2fe;
+}
+
+@layer utilities {
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+  .flex-between {
+    @apply flex items-center justify-between;
+  }
+}
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--body);
+    background: var(--white);
+  }
+}
+.input {
+  @apply w-full rounded-full border border-gray-200 px-4 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-blue-500;
+}
+
+.label {
+  @apply block text-xs text-gray-500 mb-1;
+}
+.input-sm {
+  @apply w-full h-9 px-6 text-sm
+         border border-gray-200
+         focus:outline-none focus:ring-0;
+}
